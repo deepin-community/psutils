@@ -1,0 +1,11 @@
+usr/bin
+old-scripts/fixdlsrps   usr/bin
+old-scripts/fixfmps     usr/bin
+old-scripts/fixpsditps  usr/bin
+old-scripts/fixpspps    usr/bin
+old-scripts/fixscribeps usr/bin
+old-scripts/fixtpps     usr/bin
+old-scripts/fixwfwps    usr/bin
+old-scripts/fixwpps     usr/bin
+old-scripts/fixwwps     usr/bin
+old-scripts/psmerge     usr/bin
