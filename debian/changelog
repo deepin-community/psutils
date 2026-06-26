@@ -1,3 +1,48 @@
+psutils (3.3.8-1) unstable; urgency=medium
+
+  * Add Bastian as Uploader
+  * Move to unstable
+    Closes: #1092602
+
+ -- Bastian Germann <bage@debian.org>  Sat, 15 Feb 2025 15:51:09 +0000
+
+psutils (3.3.8-0.1) experimental; urgency=medium
+
+  * Non-maintainer upload
+  * New upstream version 3.3.8
+    Closes: #1002514
+  * d/watch: Scan for every upstream version
+  * d/watch: Scan git tags (releases lack some programs)
+
+ -- Bastian Germann <bage@debian.org>  Mon, 06 Jan 2025 22:51:22 +0100
+
+psutils (1.17.dfsg-5) unstable; urgency=medium
+
+  [ Andreas Tille ]
+  * Team upload.
+  * Set Vcs fields
+  * Change watch file to report latest version of 1.x series
+  * Replace cdbs by dh
+  * d/copyright: DEP5
+  * Standards-Version: 4.7.0 (routine-update)
+  * debhelper-compat 13 (routine-update)
+  * Remove trailing whitespace in debian/changelog (routine-update)
+  * Rules-Requires-Root: no (routine-update)
+  * Fix false positive lintian warning
+
+  [ Reuben Thomas ]
+  * Respect output paper size if explicit set instead of overriding it by input
+    paper size in psnup
+    Closes: #695178
+
+  [ Bjarni Ingi Gislason ]
+  * Adjust spaces after full stops
+    Closes: #852121
+  * Some formatting improvements
+    Closes: #852123
+
+ -- Andreas Tille <tille@debian.org>  Sat, 12 Oct 2024 12:12:26 +0200
+
 psutils (1.17.dfsg-4) unstable; urgency=medium
 
   [ Antony Pavlov ]
@@ -310,7 +355,7 @@ psutils (1.17-4) unstable; urgency=low
   * fixed config problem that made all executable scripts unusable.
     (Closes Bug#16211, Bug#16624, Bug#16945, Bug#18825, Bug#19263,
             Bug#23428, Bug#23827) Sheesh.
-  
+
  -- Rob Browning <rlb@cs.utexas.edu>  Wed,  1 Jul 1998 23:44:20 -0500
 
 psutils (1.17-3) unstable; urgency=low

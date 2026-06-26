@@ -1,3 +1,5 @@
-version=3
-opts="uversionmangle=s/^/1./ dversionmangle=s/\.dfsg$//" \
- ftp://ftp.knackered.org/pub/psutils/psutils-p(\d+).tar.gz
+version=4
+
+opts="mode=git" \
+   https://github.com/rrthomas/@PACKAGE@.git \
+   refs/tags/v([\d.]+)
